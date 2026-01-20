@@ -1,0 +1,9 @@
+{
+  "name": "FGAP",
+  "description": "Founders Guru is an application designed to assist entrepreneurs with various aspects of their startup journey, including idea generation, market research, a personal Co-Founder AI, pitch deck content creation, and a curated Resource Hub, all powered by Google Gemini API.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera",
+    "microphone"
+  ]
+}
